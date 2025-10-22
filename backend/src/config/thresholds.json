@@ -1,0 +1,18 @@
+{
+"disease": {
+"alert": 0.7,
+"watch": 0.4
+},
+"irrigation": {
+"min_liters": 10.0,
+"rain_suppress_mm": 5.0
+},
+"acoustic": {
+"alert": 0.8
+},
+"soil_moisture": {
+"min": 0.25,
+"optimal": 0.35,
+"max": 0.45
+}
+}

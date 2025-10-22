@@ -1,0 +1,14 @@
+{
+"supported": ["en", "hi", "te", "ta", "mr", "bn"],
+"default": "en",
+"sms_templates": {
+"irrigation": {
+"en": "Irrigate {field_name} for {duration} min. ETc={etc}mm, Rain={rain}mm",
+"hi": "{field_name} को {duration} मि नट के लि ए सिं चा ई करें। ETc={etc}mm, वर्षा ={rain}mm"
+},
+"disease": {
+"en": "Disease risk in {field_name}: {disease_type}. Inspect and treat urgently.",
+"hi": "{field_name} में रो ग जो खि म: {disease_type}। तुरंतुरंत नि री क्षण और उपचा र करें।"
+}
+}
+}

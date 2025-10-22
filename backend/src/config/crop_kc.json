@@ -1,0 +1,26 @@
+{
+"tomato": {
+"initial": 0.6,
+"development": 0.7,
+"mid": 1.15,
+"late": 0.8
+},
+"wheat": {
+"initial": 0.3,
+"development": 0.7,
+"mid": 1.15,
+"late": 0.4
+},
+"rice": {
+"initial": 1.05,
+"development": 1.10,
+"mid": 1.20,
+"late": 0.90
+},
+"default": {
+"initial": 0.5,
+"development": 0.8,
+"mid": 1.0,
+"late": 0.7
+}
+}
