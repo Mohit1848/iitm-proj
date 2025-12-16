@@ -1,0 +1,5 @@
+- notepad filename // create and update the file
+- git add filename // Add file to staging area
+- git commit --author="JohnDoe <johndoe@gmail.com>" -m "commit message"
+- git log --author="JohnDoe" --since="2025-01-01" --until="2025-12-31"
+
